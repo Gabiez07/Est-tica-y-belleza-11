@@ -1,0 +1,232 @@
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background-color: var(#FBF6F1);
+  z-index: 100;
+}
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:#fffffe;
+}
+
+.logo img {
+  height: 85px;   /* controlás la altura, el ancho se ajusta solo */
+  width: auto;
+}
+
+.menu {
+   
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+  margin: 0;
+  padding: 0px;
+  font-size: 1.25rem;
+}
+@media (max-width: 767px) {
+  nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .menu {
+    margin-right: 0;       /* anulá el margen negativo acá */
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+.menu a {
+  text-decoration: none;
+  color:#3B2F2F;
+}
+.menu a:hover {
+  color:#C8A97E;
+}
+
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 80px; } /* evita que el header tape el título */
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.25rem;
+
+  /* overlay + imagen en una sola propiedad */
+  background-image:
+    linear-gradient(rgba(59, 47, 47, 0.45), rgba(59, 47, 47, 0.45)),
+    url("img/Fondo_mujer.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-contenido {
+  max-width: 600px;
+  color: #fff;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  
+  font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  background-color: var(--color-primario);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color:#C9877A ;
+  transform: translateY(-2px);
+}
+
+/* Pantallas más grandes */
+@media (min-width: 768px) {
+  .hero h1 { font-size: 3rem; }
+  .hero p  { font-size: 1.2rem; }
+}
+
+@media (min-width: 1024px) {
+  .hero h1 { font-size: 3.5rem; }
+}
+
+.servicios {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  text-align: center;
+}
+
+.servicios-contenedor {
+  display: flex;
+  flex-wrap: wrap;          /* las tarjetas bajan de línea si no entran */
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.servicios h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  color: #C9877A;
+}
+
+
+.tarjeta {
+  flex: 1 1 280px;          /* crece, se achica, base de 280px */
+  max-width: 340px;         /* evita que se estiren demasiado */
+  background-color: #FBF6F1;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.219);
+  overflow: hidden;         /* para que la imagen respete las esquinas redondeadas */
+  transition: transform 0.2s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.tarjeta h3,
+.tarjeta p,
+.precio {
+  padding: 0 1rem;
+}
+.tarjeta p {
+  font-style: italic;
+  font-size: 20px;
+  color: #7A6B66;
+}
+
+
+.tarjeta h3 {
+  margin: 1rem 0 0.5rem;
+  color: var(#3B2F2F);
+  font-family: "playfair display";
+}
+
+.precio {
+  display: block;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+  color:#3B2F2F;
+}
+.servicios-contenedor2 {
+  padding: 0.5rem;
+  margin: 0.5rem;
+  display:flex;
+  justify-content: space-between;
+
+
+}
+.servicio-tiempo {
+  padding: 10px;
+  margin: 10px;
+  font-family: "Alegreya";
+  font-size: 1rem;
+  color: #7A6B66;
+
+}
+.servicio-llamado {
+  padding: 10px;
+  margin: 10px;
+  background-color: #C8A97E;
+  border-radius: 25px;
+  border-style: none;
+  font-size: 1rem;
+
+}
+.servicio-btn {
+  color: #3B2F2F;
+  font-family: "poppins";
+  text-decoration: none;
+}
+.servicios-img {
+  position: relative;
+  overflow: hidden;
+
+}
+.servicios-etiqueta {
+  position: absolute;
+  top: 10px;
+  right: 0px;
+  color: #ffffff;
+  font-size: 1.5rem;
+  background-color: #7a6b6685;
+  padding: 20px;
+  font-family: "lato";
+}
