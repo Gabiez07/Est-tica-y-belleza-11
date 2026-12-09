@@ -8,7 +8,7 @@ img {
 header {
   position: sticky;
   top: 0;
-  background-color: var(#FBF6F1);
+  background-color: var(#fbf6f1);
   z-index: 100;
 }
 
@@ -97,7 +97,7 @@ section { scroll-margin-top: 80px; } /* evita que el header tape el título */
 .btn {
   display: inline-block;
   padding: 0.85rem 1.75rem;
-  background-color: var(--color-primario);
+  background-color: var(#C9877A);
   color: #fff;
   text-decoration: none;
   border-radius: 999px;
@@ -131,7 +131,7 @@ section { scroll-margin-top: 80px; } /* evita que el header tape el título */
   display: flex;
   flex-wrap: wrap;          /* las tarjetas bajan de línea si no entran */
   justify-content: center;
-  gap: 1.5rem;
+  gap: 2.5rem;
   margin-top: 2rem;
 }
 .servicios h2 {
@@ -139,7 +139,11 @@ section { scroll-margin-top: 80px; } /* evita que el header tape el título */
   font-size: 2rem;
   color: #C9877A;
 }
-
+.servicios .subtitulo {
+  font-family: "Alegreya", serif;
+  font-size: 1.25rem;
+  color: #7A6B66;
+}
 
 .tarjeta {
   flex: 1 1 280px;          /* crece, se achica, base de 280px */
@@ -229,4 +233,165 @@ section { scroll-margin-top: 80px; } /* evita que el header tape el título */
   background-color: #7a6b6685;
   padding: 20px;
   font-family: "lato";
+}
+.nosotros {
+  background-color: #C9877A;  /* rosa empolvado, alterna con servicios */
+  padding: 1.25rem;
+}
+
+.nosotros-contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;   /* celular: imagen arriba, texto abajo */
+  gap: 2rem;
+  align-items:center;
+
+}
+
+.nosotros-contenedor img {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.nosotros-texto h2 {
+  margin-bottom: 1rem;
+  font-family: "Playfair Display", serif;
+}
+
+.nosotros-texto p {
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+  font-family: "Alegreya", serif;
+}
+.nosotros-texto .btn {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  font-family: "Alegreya", serif;
+  background-color: #3b2f2f48;
+  box-shadow:#3B2F2F 8px 4px 12px;
+}
+
+@media (min-width: 768px) {
+  .nosotros-contenedor {
+    flex-direction: row;    /* escritorio: lado a lado */
+  }
+  .nosotros-contenedor img,
+  .nosotros-texto {
+    flex: 1;
+  }
+}
+.galeria {
+  max-width: 1100px;
+  margin: 0 auto;           /* centra la sección */
+  padding: 3rem 1.25rem;    /* arriba/abajo | izquierda/derecha */
+  text-align: center;
+
+}
+.galeria h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  color: #C9877A;
+}
+.galeria p {
+  font-family: "Alegreya", serif;
+  font-size: 1.25rem;
+  color: #7A6B66;
+}
+.contenedor-figure {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;   /* no uses space-between ni space-around */
+  gap: 1.5rem; 
+  
+  
+}
+.figure {
+  flex: 1 1 280px;
+  max-width: 340px;
+  margin: 0;
+  background-color:#FBF6F1;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  
+}
+.figure:hover {
+  transform: translateY(-4px);
+}
+.figure img {
+  width: 100%;
+  max-width:400px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  
+
+}
+figure h3 {
+  margin: 0;
+  padding: 1.5rem;
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  color: #C9877A;
+}
+.figure p {
+  margin:auto;
+  padding:1rem;
+  font-family: "Alegreya", serif;
+}
+.galeria-btn {
+  margin:1.5em;
+  padding:0.75rem 1.25rem;
+  border-radius: 25px;
+  border-style: none;
+  background-color:#C8A97E;
+
+
+
+}
+.galeria-instagram {
+  text-decoration:none;
+  color:#3B2F2F;
+  font-family: "lato";
+  font-size:1.25rem;
+}
+
+.testimonios {
+  display:flex;
+  flex-direction:column;
+  max-width:1100px;
+  margin:0 auto;
+  padding:3rem 1.25rem;
+  text-align:center;
+}
+.testimonios h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  color: #C9877A;
+
+}
+.testimonios p {
+  font-family: "Alegreya", serif;
+  font-size: 1.25rem;
+  color: #7A6B66;
+}
+.testimonios-contenedor {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:2rem;
+  margin-top:2rem;
+}
+blockquote {
+  flex: 1 1 280px;
+  max-width: 340px;
+  margin: 0;
+  padding: 1.5rem;
+  background-color:#FBF6F1;
+  border-radius:12px;
+  
 }
