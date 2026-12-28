@@ -395,3 +395,90 @@ blockquote {
   border-radius:12px;
   
 }
+blockquote p {
+  display: flex;
+  font-style: italic;
+  font-size: 2rem;
+  color: #7A6B66;
+  
+
+
+}
+blockquote img {
+  width: 100%;
+  max-width: 450px;
+  aspect-ratio: 1 / 1;
+
+}
+h4 {
+  margin: auto;
+  padding: auto;
+  font-family: "playfair Display", serif;
+  font-size: 1.25rem;
+}
+.contacto {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;   /* celular: imagen arriba, texto abajo */
+  gap: 2rem;
+  align-items:center;
+  
+}
+.contacto h1 {
+  color: #C9877A;
+}
+.contacto p {
+  font-family: "Alegreya", serif;
+  font-size: 1.25rem;
+  color: #7A6B66;
+}
+.contacto-ctn {
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  gap: 1rem;
+}
+.WhatsApp {
+  background: linear-gradient(45deg, #128C7E 0%, #25D366 100%);
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: sans-serif;
+  border-radius: 25px;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-around;
+  gap: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.WhatsApp:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+.Instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: sans-serif;
+  border-radius: 25px;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-around;
+  gap: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.Instagram:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
