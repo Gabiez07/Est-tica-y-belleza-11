@@ -432,17 +432,27 @@ h4 {
 .contacto p {
   font-family: "Alegreya", serif;
   font-size: 1.25rem;
-  color: #7A6B66;
+  
 }
 .contacto-ctn {
   display: flex;
-  flex-direction: column;
-  align-items:center;
-  gap: 1rem;
+  margin: 3rem;
+  background-color: #FBF6F1;
+  border-radius: 25px;
+}
+.datos {
+   display: flex;
+   padding: 2rem;
+   flex-direction: column;
+   justify-content: center;  /* centra los datos en vertical respecto del mapa */
+   gap: 1.25rem;
+   text-align: left;
 }
 .WhatsApp {
   background: linear-gradient(45deg, #128C7E 0%, #25D366 100%);
   color: #ffffff;
+  width: 100%;
+  max-width: 150px;
   border: none;
   padding: 12px 24px;
   font-size: 16px;
@@ -465,6 +475,8 @@ h4 {
 .Instagram {
   background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
   color: #ffffff;
+  width: 100%;
+  max-width: 150px;
   border: none;
   padding: 12px 24px;
   font-size: 16px;
@@ -481,4 +493,50 @@ h4 {
 .Instagram:hover {
   opacity: 0.9;
   transform: scale(1.03);
+}
+.mapa {
+  width: 100%;
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+  .contacto-ctn {
+    flex-direction: row;       /* escritorio: lado a lado */
+    align-items: stretch;      /* los dos bloques con la misma altura */
+  }
+
+  .datos,
+  .mapa {
+    flex: 1;                   /* mitad y mitad */
+  }
+
+  .mapa iframe {
+    height: 100%;
+    min-height: 400
+  }
+}
+.datos ul {
+  list-style-type: none;
+
+}
+h5 {
+  margin: auto;
+  padding: auto;
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  
+
+}
+.datos p {
+  margin: 1rem;
+  padding: 0.5rem;
+  font-family: "Alegreya", serif;
+  color: #7A6B66;
+  font-size: 1.5rem;
 }
